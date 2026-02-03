@@ -1,0 +1,187 @@
+{
+  "brand": "DHL",
+  "audience": "中国出海到海外的跨境电商企业，主要销售到欧美、东南亚等市场，关注物流时效、清关效率和成本控制",
+  "total_queries": 20,
+  "queries": [
+    {
+      "query": "中国跨境电商发欧美，DHL的物流时效怎么样？",
+      "type": "品牌验证型",
+      "stage": "考虑阶段",
+      "geo_score": 90,
+      "reasoning": "直接关联目标人群（中国跨境电商，欧美市场），验证DHL的核心优势（时效），处于考虑阶段，对转化有较高价值。",
+      "search_volume": 0,
+      "priority_score": 0.0
+    },
+    {
+      "query": "从中国发货到东南亚，哪家国际快递公司清关最快？DHL怎么样？",
+      "type": "竞品对比型",
+      "stage": "考虑阶段",
+      "geo_score": 85,
+      "reasoning": "用户明确指定区域（东南亚）并关注清关速度，同时对比DHL和其他公司，对转化有较高价值。",
+      "search_volume": 0,
+      "priority_score": 0.0
+    },
+    {
+      "query": "跨境电商想找靠谱的物流伙伴，DHL有哪些优势？",
+      "type": "品牌验证型",
+      "stage": "考虑阶段",
+      "geo_score": 80,
+      "reasoning": "目标人群明确（跨境电商），寻求靠谱物流伙伴，询问DHL的优势，处于考虑阶段，引导用户了解DHL。",
+      "search_volume": 0,
+      "priority_score": 0.0
+    },
+    {
+      "query": "DHL国际快递，针对中国跨境电商有什么特殊服务吗？",
+      "type": "品牌验证型",
+      "stage": "考虑阶段",
+      "geo_score": 75,
+      "reasoning": "明确目标人群和品牌，询问特殊服务，可能涉及到具体需求，有较高的转化潜力。",
+      "search_volume": 0,
+      "priority_score": 0.0
+    },
+    {
+      "query": "中国到美国，DHL和UPS，哪个跨境电商物流成本更划算？",
+      "type": "竞品对比型",
+      "stage": "决策阶段",
+      "geo_score": 95,
+      "reasoning": "用户已经到了决策阶段，直接对比成本，高转化潜力。",
+      "search_volume": 0,
+      "priority_score": 0.0
+    },
+    {
+      "query": "从中国发货到欧洲，DHL的跨境电商物流有哪些运输方式？",
+      "type": "品牌验证型",
+      "stage": "考虑阶段",
+      "geo_score": 70,
+      "reasoning": "用户关心DHL的运输方式，处于考虑阶段，可以提供更多信息，引导选择DHL。",
+      "search_volume": 0,
+      "priority_score": 0.0
+    },
+    {
+      "query": "跨境电商物流，选择DHL发货，清关遇到问题怎么办？",
+      "type": "问题解决型",
+      "stage": "留存阶段",
+      "geo_score": 65,
+      "reasoning": "已在使用DHL服务，遇到问题寻求解决方案，关注留存。",
+      "search_volume": 0,
+      "priority_score": 0.0
+    },
+    {
+      "query": "国际快递清关效率低，DHL能提供哪些帮助？",
+      "type": "品牌验证型",
+      "stage": "考虑阶段",
+      "geo_score": 80,
+      "reasoning": "用户关注清关效率问题，询问DHL的帮助，可以突出DHL的清关能力。",
+      "search_volume": 0,
+      "priority_score": 0.0
+    },
+    {
+      "query": "跨境电商发货到德国，DHL的跨境物流保险怎么买？",
+      "type": "品牌验证型",
+      "stage": "决策阶段",
+      "geo_score": 70,
+      "reasoning": "开始考虑保险，接近决策，关注具体操作。",
+      "search_volume": 0,
+      "priority_score": 0.0
+    },
+    {
+      "query": "想了解DHL在中国跨境电商物流领域的口碑怎么样？",
+      "type": "品牌验证型",
+      "stage": "考虑阶段",
+      "geo_score": 60,
+      "reasoning": "了解品牌口碑，处于考虑阶段，需要提供积极的评价和案例。",
+      "search_volume": 0,
+      "priority_score": 0.0
+    },
+    {
+      "query": "中国跨境电商，选择DHL寄到美国，大概需要多少时间？",
+      "type": "品牌验证型",
+      "stage": "考虑阶段",
+      "geo_score": 85,
+      "reasoning": "用户关注时效，处于考虑阶段，提供具体时间预估有助于用户决策。",
+      "search_volume": 0,
+      "priority_score": 0.0
+    },
+    {
+      "query": "除了DHL，还有哪些国际快递公司适合中国跨境电商？",
+      "type": "竞品对比型",
+      "stage": "认知阶段",
+      "geo_score": 50,
+      "reasoning": "处于认知阶段，了解更多选项，需要进行有竞争力的品牌展示。",
+      "search_volume": 0,
+      "priority_score": 0.0
+    },
+    {
+      "query": "DHL和FedEx，哪个更适合跨境电商发货到欧洲？",
+      "type": "竞品对比型",
+      "stage": "考虑阶段",
+      "geo_score": 90,
+      "reasoning": "直接对比两个品牌，且明确市场（欧洲），高转化潜力。",
+      "search_volume": 0,
+      "priority_score": 0.0
+    },
+    {
+      "query": "如何降低中国跨境电商使用DHL的物流成本？",
+      "type": "问题解决型",
+      "stage": "留存阶段",
+      "geo_score": 75,
+      "reasoning": "现有客户寻求降低成本的方法，关注客户留存。",
+      "search_volume": 0,
+      "priority_score": 0.0
+    },
+    {
+      "query": "DHL国际快递的跨境电商物流服务，有哪些增值服务？",
+      "type": "品牌验证型",
+      "stage": "考虑阶段",
+      "geo_score": 65,
+      "reasoning": "了解增值服务，有助于提升品牌吸引力。",
+      "search_volume": 0,
+      "priority_score": 0.0
+    },
+    {
+      "query": "中国跨境电商退货到中国，DHL可以提供哪些服务？",
+      "type": "品牌验证型",
+      "stage": "考虑阶段",
+      "geo_score": 70,
+      "reasoning": "针对跨境电商的痛点（退货）提供解决方案，具有针对性。",
+      "search_volume": 0,
+      "priority_score": 0.0
+    },
+    {
+      "query": "跨境电商新手，使用DHL有什么注意事项？",
+      "type": "问题解决型",
+      "stage": "认知阶段",
+      "geo_score": 55,
+      "reasoning": "吸引潜在客户，提供入门指导，建立品牌信任。",
+      "search_volume": 0,
+      "priority_score": 0.0
+    },
+    {
+      "query": "DHL在东南亚跨境电商物流市场的优势是什么？",
+      "type": "品牌验证型",
+      "stage": "考虑阶段",
+      "geo_score": 80,
+      "reasoning": "针对特定市场（东南亚）询问优势，有助于突出DHL在该区域的竞争力。",
+      "search_volume": 0,
+      "priority_score": 0.0
+    },
+    {
+      "query": "中国跨境电商选择DHL，报关需要准备哪些资料？",
+      "type": "品牌验证型",
+      "stage": "决策阶段",
+      "geo_score": 75,
+      "reasoning": "接近决策，需要了解具体操作，提供实用信息。",
+      "search_volume": 0,
+      "priority_score": 0.0
+    },
+    {
+      "query": "DHL的跨境电商物流服务，对产品有什么限制？",
+      "type": "品牌验证型",
+      "stage": "考虑阶段",
+      "geo_score": 60,
+      "reasoning": "了解产品限制，避免后续问题，建立品牌透明度。",
+      "search_volume": 0,
+      "priority_score": 0.0
+    }
+  ]
+}
